@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding:0;
+     font-family: "Solway", serif;
+}
+nav{
+    margin-left: 100px;
+    display:flex;
+justify-content: space-between;
+align-items: center;
+}
+nav img
+{
+    width: 150px;
+}
+nav li{
+    display: inline;
+    margin-right: 20px;
+}
+nav a{
+text-decoration: none;
+font-size: 20px;
+color: black;
+font-weight: bolder ;
+}
+nav a:hover {                        
+    color: red;
+    text-decoration: underline;
+}
+#home{
+    margin:100px 0px 0px 100px ;        
+    position: relative;
+    height:100vh;
+}
+
+/* top right bottom left */
+.home-contents h1{
+    font-family: "Pacifico", cursive;
+    font-size: 40px;
+}
+.home-contents {
+    width: 40%;;
+}
+.home-contents p {
+    width: 70%;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+.home-contents a{
+text-decoration: none;
+background-color: black;
+padding: 8px;
+color: wheat;
+border-radius: 7px;
+}
+
+.second-name{
+    color: rgba(255, 255, 0, 0.49);
+        font-family: "Pacifico", cursive;
+
+}
+.home-images{
+    width: 60%;
+    height: 73%;
+    position:absolute;
+    right: 0;
+    top: -100px;
+}
+.group-image{
+    position:absolute;
+    height:100%;
+    left: 0px;
+    top: 0px;
+
+    transition: left 300ms , top 500ms;
+}
+.home-images:hover #girl{
+left: -50px;
+}
+.home-images:hover #shape{
+    top: -50px;
+
+}
